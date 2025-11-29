@@ -1,0 +1,82 @@
+/* Reset some default browser styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header Section */
+header {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  color: #ff9900;
+}
+
+/* Section Styling */
+section {
+  padding: 40px 80px;
+  text-align: center;
+}
+
+/* Skills List */
+#skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+#skills li {
+  display: inline-block;
+  background: #ff9900;
+  color: white;
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+/* Project Cards */
+.project-card {
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 60%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  text-align: left;
+}
+
+/* Contact Section */
+#contact a {
+  color: #ff9900;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
